@@ -21,7 +21,7 @@ export default function Home() {
           </div>
 
           {/* Name */}
-          <h1 className="text-3xl font-bold text-white mb-2">Seu Nome</h1>
+          <h1 className="text-3xl font-bold text-white mb-2">xóvem confuso</h1>
 
           {/* Bio */}
           <p className="text-gray-400 text-sm">
